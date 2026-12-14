@@ -1,5 +1,5 @@
 ---
-title: Music City Loop: Prufrock-MB3 starts launch process, MB4 to arrive by year-end
+title: "Music City Loop: Prufrock-MB3 starts launch process, MB4 to arrive by year-end"
 description: Official December 1 blog post confirms ongoing tunneling by MB1 and MB2, MB3 mobilization and launch prep completed in under a month, and MB4 arrival before year-end.
 pubDate: 2026-12-01
 sourceName: The Boring Company official blog

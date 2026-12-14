@@ -1,5 +1,5 @@
 ---
-title: Music City Loop December 2026 update: MB3 launch process started, MB4 due by year-end
+title: "Music City Loop December 2026 update: MB3 launch process started, MB4 due by year-end"
 description: Official December 1, 2026 Music City Loop blog post states Prufrock-MB1 and Prufrock-MB2 continue tunneling with efficiency gains, Prufrock-MB3 has started the launch process along the airport alignment, and Prufrock-MB4 will arrive before the end of the year. All required permits have been obtained.
 pubDate: 2026-12-01
 sourceName: The Boring Company official blog
