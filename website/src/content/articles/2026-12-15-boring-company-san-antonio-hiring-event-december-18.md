@@ -9,9 +9,12 @@ sourceUrl: https://x.com/boringcompany/status/2132687395388878923
 author: Tunnelati
 draft: false
 category: Projects
+image: "/images/articles/2026-12-15-boring-company-san-antonio-hiring-event-december-18.jpg"
 ---
 
 On 15 December 2026 The Boring Company posted that it is hiring in San Antonio, with a hiring event on Friday 18 December.
+
+![Second photo from The Boring Company post about the San Antonio hiring event](/images/articles/2026-12-15-boring-company-san-antonio-hiring-event-december-18-2.jpg)
 
 > San Antonio, we’re hiring!
 >
